@@ -1,3 +1,3 @@
+# iFinDPy 需从同花顺 iFinD 官方下载中心安装，不从 PyPI 假定安装。
 fastapi>=0.115
 uvicorn[standard]>=0.30
-iFinDPy
